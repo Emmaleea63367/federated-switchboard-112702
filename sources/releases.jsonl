@@ -1,0 +1,5 @@
+{"seq":15,"change":"change-r1","app":"reply","cohort":"east","asked":7,"running":null,"state":"received","route":null}
+{"seq":16,"change":"change-r2","app":"reply","cohort":"west","asked":7,"running":null,"state":"received","route":null}
+{"seq":21,"change":"change-r1","app":"reply","cohort":"east","asked":7,"running":8,"state":"observed","route":"new.city"}
+{"seq":22,"change":"change-r2","app":"reply","cohort":"west","asked":7,"running":null,"state":"waiting","route":null}
+{"seq":24,"change":"change-r1","app":"reply","cohort":"east","asked":7,"running":null,"state":"received","route":null}

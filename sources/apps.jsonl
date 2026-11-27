@@ -1,0 +1,3 @@
+{"seq":5,"app":"reply","revision":7,"cohorts":["east","west"],"required":["role","district"]}
+{"seq":6,"app":"case-view","revision":2,"cohorts":["east","west"],"required":["roles"]}
+{"seq":18,"app":"reply","revision":8,"cohorts":["east","west"],"required":["permissions","district"]}

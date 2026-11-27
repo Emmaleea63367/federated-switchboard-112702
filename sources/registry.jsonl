@@ -1,0 +1,5 @@
+{"seq":1,"identifier":"id-1","issuer":"old.hall","subject":"75","person":"person-7","rev":1}
+{"seq":2,"identifier":"id-2","issuer":"new.city","subject":"173","person":"person-7","rev":1}
+{"seq":3,"identifier":"id-3","issuer":"branch.hall","subject":"75","person":"person-8","rev":1}
+{"seq":4,"identifier":"id-4","issuer":"new.city","subject":"183","person":"person-8","rev":1}
+{"seq":17,"identifier":"id-4","issuer":"new.city","subject":"183","person":null,"rev":2}

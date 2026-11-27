@@ -1,0 +1,7 @@
+{"seq":7,"sample":"cmp-1","app":"reply","revision":7,"cohort":"east","identifier":"id-1","claims":{"role":["review"],"district":"east"},"actions":["view","review"],"session":"s-51"}
+{"seq":8,"sample":"cmp-1","app":"reply","revision":7,"cohort":"east","identifier":"id-2","claims":{"role":["review"],"district":"east"},"actions":["view","review"],"session":"s-99"}
+{"seq":9,"sample":"cmp-2","app":"case-view","revision":2,"cohort":"west","identifier":"id-3","claims":{"roles":["read"]},"actions":["view"],"session":"s-32"}
+{"seq":10,"sample":"cmp-2","app":"case-view","revision":2,"cohort":"west","identifier":"id-4","claims":{"roles":[]},"actions":[],"session":"s-33"}
+{"seq":11,"sample":"cmp-3","app":"case-view","revision":2,"cohort":"east","identifier":"id-2","claims":{},"actions":[],"session":"s-34"}
+{"seq":19,"sample":"live-1","app":"reply","revision":8,"cohort":"east","identifier":"id-2","claims":{"permissions":["reply"],"district":"east"},"actions":["view","reply"],"session":"s-99"}
+{"seq":20,"sample":"live-2","app":"reply","revision":8,"cohort":"west","identifier":"id-4","claims":{"permissions":[],"district":"west"},"actions":[],"session":"s-44"}

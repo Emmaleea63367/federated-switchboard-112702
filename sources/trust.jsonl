@@ -1,0 +1,4 @@
+{"seq":12,"app":"reply","cohort":"east","entrance":"old.hall","state":"allowed"}
+{"seq":13,"app":"reply","cohort":"east","entrance":"new.city","state":"allowed"}
+{"seq":14,"app":"case-view","cohort":"west","entrance":"branch.hall","state":"allowed"}
+{"seq":23,"app":"reply","cohort":"east","entrance":"old.hall","state":"retired"}
